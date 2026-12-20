@@ -1,14 +1,3 @@
-# Murat Koray Özkan
-
-I'm an R&D hardware design engineer working on sensor electronics, PCB design and embedded systems. I also build Windows applications to simulate lab setups, compare measurements and explore data.
-
-## Selected projects
-
-- [SIMELVA Studio](https://github.com/muratkorayozkan/simelva-studio-releases) · Run virtual tests, compare measurements and calibrate digital twins of lab equipment.
-- [iFerry](https://github.com/muratkorayozkan/iFerry) · Transfer files between Windows and mobile devices over Wi-Fi using a browser or iOS Shortcuts.
-- [Pivluma](https://github.com/muratkorayozkan/Pivluma) · Explore market forecasts and track daily portfolio changes on Windows.
-- [Landafore](https://github.com/muratkorayozkan/Landafore) · An early-stage project exploring how urban growth scenarios affect individual land parcels.
-
 ## Get in touch
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/muratkorayozkan)
