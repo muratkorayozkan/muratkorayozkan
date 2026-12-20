@@ -1,7 +1,7 @@
 ![Murat Koray Özkan — Hardware R&D, PCB design, sensor electronics and embedded systems](assets/hardware.svg)
 
 <p align="center">
-  <img src="assets/hardware-tools.svg" width="770" alt="Altium Designer, STM32, Renesas, Texas Instruments, ESP32, LTspice, PSpice">
+  <img src="assets/hardware-tools.svg" height="36" alt="Altium Designer, STM32, Renesas, Texas Instruments, ESP32, LTspice, Cadence PSpice">
 </p>
 
 <p align="center">
