@@ -1,7 +1,7 @@
 ![Murat Koray Özkan — Hardware R&D, PCB design, sensor electronics and embedded systems](assets/hardware.svg)
 
 <p align="center">
-  <img src="assets/technology-grid.svg" width="332" alt="Altium Designer, STM32, Renesas, Texas Instruments, ESP32, LTspice, Cadence PSpice, Arduino, C, C++, MATLAB, Python, C#, .NET, Visual Studio and Git">
+  <img src="assets/technology-grid.svg?v=bca45d3" width="289" alt="Altium Designer, STM32, Renesas, Texas Instruments, ESP32, LTspice, Cadence PSpice, C, MATLAB, Python, C#, .NET, Visual Studio and Git">
 </p>
 
 ## Windows applications
