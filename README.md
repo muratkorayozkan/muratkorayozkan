@@ -1,16 +1,20 @@
 ![Murat Koray Özkan — Hardware R&D, PCB design, sensor electronics and embedded systems](assets/hardware.svg)
 
 <p align="center">
-  <img src="assets/skills-14.svg" width="289" alt="Altium Designer, STM32, Renesas, Texas Instruments, ESP32, LTspice, Cadence PSpice, C, MATLAB, Python, C#, .NET, Visual Studio and Git">
+  <img src="assets/skills-21.svg" width="338" alt="Altium Designer, STM32, Renesas, Texas Instruments, ESP32, LTspice, Cadence PSpice, C, MATLAB, Python, C#, .NET, Visual Studio, Git, Bluetooth, Jupyter, GitHub, LabVIEW, Simulink, KiCad, VS Code">
 </p>
 
-## Windows applications
+## GitHub Stats
 
-| Project | Purpose | Latest release |
-| :--- | :--- | :--- |
-| [SIMELVA Studio](https://github.com/muratkorayozkan/simelva-studio-releases) | Simulate lab equipment and compare measurements with a digital twin. | [![SIMELVA Studio latest release](https://img.shields.io/github/v/release/muratkorayozkan/simelva-studio-releases?label=&color=166d68&style=flat-square)](https://github.com/muratkorayozkan/simelva-studio-releases/releases/latest) |
-| [Pivluma](https://github.com/muratkorayozkan/Pivluma) | Explore market forecasts and track daily portfolio changes. | [![Pivluma latest release](https://img.shields.io/github/v/release/muratkorayozkan/Pivluma?label=&color=166d68&style=flat-square)](https://github.com/muratkorayozkan/Pivluma/releases/latest) |
-| [iFerry](https://github.com/muratkorayozkan/iFerry) | Transfer files over Wi-Fi using a browser or iOS Shortcuts. | [![iFerry latest release](https://img.shields.io/github/v/release/muratkorayozkan/iFerry?label=&color=166d68&style=flat-square)](https://github.com/muratkorayozkan/iFerry/releases/latest) |
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=muratkorayozkan&amp;label=Profile%20views&amp;color=166d68&amp;style=flat">
+</p>
+
+<p align="center">
+  <img alt="GitHub statistics" width="410" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=muratkorayozkan&amp;theme=github_dark">
+</p>
+
+![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=muratkorayozkan&bg_color=0d1117&color=b6cbd9&line=70e2c7&point=ffffff&area=true&hide_border=true&custom_title=Contributions)
 
 ## Get in touch
 
