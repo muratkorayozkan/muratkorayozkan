@@ -14,7 +14,7 @@
   <img alt="GitHub statistics" width="410" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=muratkorayozkan&amp;theme=github_dark">
 </p>
 
-![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=muratkorayozkan&bg_color=0d1117&color=b6cbd9&line=70e2c7&point=ffffff&area=true&hide_border=true&custom_title=Contributions)
+![Contribution graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=muratkorayozkan&theme=github_dark)
 
 ## Get in touch
 
