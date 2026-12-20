@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="220" viewBox="0 0 1040 220">
+<title>Murat Koray Özkan | Embedded Systems · Hardware Design · Sensor Electronics</title>
+<defs>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#315163"/></pattern>
+<g id="lane" stroke="#498582" stroke-width="2" fill="none"><path d="M0 0h48l36 -36h145"/><circle r="4" fill="#0d2030"/></g>
+</defs>
+<rect width="1040" height="220" rx="14" fill="#0d2030"/>
+<path fill="url(#grid)" d="M570 0h470v220H570z"/>
+<g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<text x="48" y="55" fill="#70e2c7" font-weight="600" font-size="15" letter-spacing="3">R&amp;D</text>
+<text x="45" y="121" fill="#f2f7fa" font-weight="700" font-size="54" letter-spacing="-1.6">Murat Koray Özkan</text>
+<text x="48" y="167" fill="#b6cbd9" font-size="19.5">Embedded Systems · Hardware Design · Sensor Electronics</text>
+</g>
+<g transform="translate(826 41)"><use href="#lane"/><use href="#lane" y="14"/><use href="#lane" y="28"/></g>
+<g transform="translate(826 179) scale(1 -1)"><use href="#lane"/><use href="#lane" y="14"/><use href="#lane" y="28"/></g>
+<g fill="none" stroke="#70e2c7" stroke-width="3.5" stroke-linejoin="round">
+<path d="M636 110h69v-34h47v68h47v-34h62c22 0 23-46 45-46s23 92 45 92 23-46 45-46h44"/>
+<circle cx="630" cy="110" r="6"/></g></svg>
