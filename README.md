@@ -1,7 +1,7 @@
 ![Murat Koray Özkan — Hardware R&D, PCB design, sensor electronics and embedded systems](assets/hardware.svg)
 
 <p align="center">
-  <img src="assets/skills-26.svg" width="415" alt="Altium Designer, KiCad, ARM, STM32, Renesas, Texas Instruments, Microchip, ESP32, Bluetooth, LTspice, Cadence PSpice, LabVIEW, MATLAB, Simulink, Jupyter, Python, C, TI Code Composer Studio, Visual Studio, VS Code, C#, .NET, PowerShell, Git, GitHub, GitHub Actions">
+  <img src="assets/skills-26-ccs.svg" width="415" alt="Altium Designer, KiCad, ARM, STM32, Renesas, Texas Instruments, Microchip, ESP32, Bluetooth, LTspice, Cadence PSpice, LabVIEW, MATLAB, Simulink, Jupyter, Python, C, TI Code Composer Studio, Visual Studio, VS Code, C#, .NET, PowerShell, Git, GitHub, GitHub Actions">
 </p>
 
 ## Get in touch
